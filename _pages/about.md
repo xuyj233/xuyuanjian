@@ -230,7 +230,7 @@ My past research has focused on **sample selection and sample quality assessment
   </div>
 </div>
 
-My papers have been accepted at venues including **ICLR 2027**, **NeurIPS 2026**, **ICML 2026** (one paper selected as <span style="background-color: #fff3e0; color: #e65100; padding: 2px 8px; border-radius: 4px; font-weight: bold;">🏆 Spotlight</span>), **ACL 2026**, **ACL 2023**, **ACL 2025**, **ICAIF 2025**, and **ICASSP 2026** (<span style="background-color: #fff3e0; color: #e65100; padding: 2px 8px; border-radius: 4px; font-weight: bold;">🏆 Oral</span>). I also serve as a reviewer for leading conferences such as **NeurIPS**, **ICLR**, and **ICML** (selected as <span style="background-color: #fff3e0; color: #e65100; padding: 2px 8px; border-radius: 4px; font-weight: bold;">🏆 Gold Reviewer</span>).
+My papers have been accepted at leading conferences such as **ICLR**, **ICML**, **NeurIPS**, and **ACL**. I also serve as a reviewer for leading conferences such as **NeurIPS**, **ICLR**, and **ICML** (selected as <span style="background-color: #fff3e0; color: #e65100; padding: 2px 8px; border-radius: 4px; font-weight: bold;">🏆 Gold Reviewer</span>).
 
 <!-- <hr style="border: 2px solid #ccc; margin: 2em 0;"> -->
 
@@ -533,9 +533,9 @@ My papers have been accepted at venues including **ICLR 2027**, **NeurIPS 2026**
   </article>
 </div>
 
-## 📝 Selected Publications (Corpora & Benchmarks)
+## 📝 Selected Publications (Data Construction)
 
-<div class="publication-showcase" aria-label="Selected corpora and benchmark publications">
+<div class="publication-showcase" aria-label="Selected data construction publications">
   <article class="publication-card">
     <figure class="publication-card__media">
       <a href="https://aclanthology.org/2026.findings-acl.1198/" target="_blank" rel="noopener">

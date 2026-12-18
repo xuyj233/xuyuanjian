@@ -212,7 +212,7 @@ My past research has focused on **sample selection and sample quality assessment
           <div class="stage-paper"><strong>CUBE</strong> · Reasoning quality assessment</div>
         </div>
       </div>
-      <div class="stage-venue">ACL 2023 · ICLR 2027 (All Positive)</div>
+      <div class="stage-venue">ACL 2023 · ICLR 2027</div>
     </div>
     <div class="stage-card active">
       <div>
@@ -230,7 +230,7 @@ My past research has focused on **sample selection and sample quality assessment
   </div>
 </div>
 
-My work has been published at venues including **NeurIPS 2026**, **ICML 2026** (one paper selected as <span style="background-color: #fff3e0; color: #e65100; padding: 2px 8px; border-radius: 4px; font-weight: bold;">🏆 Spotlight</span>), **ACL 2026**, **ACL 2023**, **ACL 2025**, **ICAIF 2025**, and **ICASSP 2026** (<span style="background-color: #fff3e0; color: #e65100; padding: 2px 8px; border-radius: 4px; font-weight: bold;">🏆 Oral</span>). I also serve as a reviewer for leading conferences such as **NeurIPS**, **ICLR**, and **ICML** (selected as <span style="background-color: #fff3e0; color: #e65100; padding: 2px 8px; border-radius: 4px; font-weight: bold;">🏆 Gold Reviewer</span>).
+My papers have been accepted at venues including **ICLR 2027**, **NeurIPS 2026**, **ICML 2026** (one paper selected as <span style="background-color: #fff3e0; color: #e65100; padding: 2px 8px; border-radius: 4px; font-weight: bold;">🏆 Spotlight</span>), **ACL 2026**, **ACL 2023**, **ACL 2025**, **ICAIF 2025**, and **ICASSP 2026** (<span style="background-color: #fff3e0; color: #e65100; padding: 2px 8px; border-radius: 4px; font-weight: bold;">🏆 Oral</span>). I also serve as a reviewer for leading conferences such as **NeurIPS**, **ICLR**, and **ICML** (selected as <span style="background-color: #fff3e0; color: #e65100; padding: 2px 8px; border-radius: 4px; font-weight: bold;">🏆 Gold Reviewer</span>).
 
 <!-- <hr style="border: 2px solid #ccc; margin: 2em 0;"> -->
 
@@ -306,13 +306,8 @@ My work has been published at venues including **NeurIPS 2026**, **ICML 2026** (
   color: #175cd3;
   background: #eaf2ff;
 }
-.publication-tag--positive {
-  color: #067647;
-  background: #e6f7ed;
-}
 .publication-tag--published,
-.publication-tag--review,
-.publication-tag--positive {
+.publication-tag--review {
   font-size: 0.75em;
   font-weight: 800;
 }
@@ -485,8 +480,7 @@ My work has been published at venues including **NeurIPS 2026**, **ICML 2026** (
     </figure>
     <div class="publication-card__body">
       <div class="publication-card__tags">
-        <span class="publication-tag publication-tag--published">ICLR 2027</span>
-        <span class="publication-tag publication-tag--positive">✓ All Positive Reviews</span>
+        <span class="publication-tag publication-tag--published">Accepted at ICLR 2027</span>
         <span class="publication-tag publication-tag--rank">CCF A · CORE A*</span>
       </div>
       <h3>CUBE: Benchmarking Sample Reasoning Quality from Internal Geometric Dynamics in LLMs</h3>
@@ -687,7 +681,7 @@ I am currently pursuing a Ph.D. in Fintech at the **Hong Kong University of Scie
 <strong>Tencent Hunyuan</strong>
 <span style="color: #555; font-size: 0.95em;">Top Talent Research Intern</span>
 </div>
-<p style="margin: 0.65em 0 0 0; color: #444; line-height: 1.65;">Working on quality assessment for unlabeled samples and the design of frontier agentic benchmarks.</p>
+<p style="margin: 0.65em 0 0 0; color: #444; line-height: 1.65;">Working on quality assessment for unlabeled samples and the design of frontier agentic benchmarks. Proposed <em>CUBE</em>, which was accepted at <em>ICLR 2027</em>.</p>
 </div>
 </div>
 

@@ -307,10 +307,12 @@ My papers have been accepted at leading conferences such as **ICLR**, **ICML**, 
   background: #eaf2ff;
 }
 .publication-tag--published,
-.publication-tag--review {
+.publication-tag--review,
+.publication-tag--preprint {
   font-size: 0.75em;
   font-weight: 800;
 }
+.publication-tag--preprint,
 .publication-tag--rank {
   color: #475467;
   background: #f2f4f7;
@@ -368,28 +370,6 @@ My papers have been accepted at leading conferences such as **ICLR**, **ICML**, 
 <div class="publication-showcase" aria-label="Selected data strategy publications">
   <article class="publication-card">
     <figure class="publication-card__media">
-      <a href="https://arxiv.org/abs/2605.31164" target="_blank" rel="noopener">
-        <img src="{{ '/static/publication-figures/d3.webp' | relative_url }}" alt="D3 influence-aware data scheduling framework" loading="lazy">
-      </a>
-      <figcaption>Scheduling overview. Influence-aware ordering from pairwise batch interactions to a learned training trajectory.</figcaption>
-    </figure>
-    <div class="publication-card__body">
-      <div class="publication-card__tags">
-        <span class="publication-tag publication-tag--published">ICML 2026</span>
-        <span class="publication-tag publication-tag--rank">CCF A · CORE A*</span>
-      </div>
-      <h3>D<sup>3</sup>: Dynamic Directional Graph-Constrained Data Scheduling for LLM Training</h3>
-      <p class="publication-card__authors"><strong>Yuanjian Xu</strong>, et al. · MSRA</p>
-      <p class="publication-card__summary">D<sup>3</sup> models gradient and curvature interactions between micro-batches as a directional graph, then solves for a training order that improves the optimization trajectory.</p>
-      <div class="publication-card__links">
-        <a href="https://arxiv.org/abs/2605.31164" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Paper</a>
-        <a href="https://github.com/xuyj233/D3" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
-      </div>
-    </div>
-  </article>
-
-  <article class="publication-card">
-    <figure class="publication-card__media">
       <a href="https://arxiv.org/abs/2605.31175" target="_blank" rel="noopener">
         <img src="{{ '/static/publication-figures/direct.webp' | relative_url }}" alt="Geometric comparison of stable training and annealing" loading="lazy">
       </a>
@@ -412,6 +392,44 @@ My papers have been accepted at leading conferences such as **ICLR**, **ICML**, 
 
   <article class="publication-card">
     <figure class="publication-card__media">
+      <a href="https://arxiv.org/abs/2605.31164" target="_blank" rel="noopener">
+        <img src="{{ '/static/publication-figures/d3.webp' | relative_url }}" alt="D3 influence-aware data scheduling framework" loading="lazy">
+      </a>
+      <figcaption>Scheduling overview. Influence-aware ordering from pairwise batch interactions to a learned training trajectory.</figcaption>
+    </figure>
+    <div class="publication-card__body">
+      <div class="publication-card__tags">
+        <span class="publication-tag publication-tag--published">ICML 2026</span>
+        <span class="publication-tag publication-tag--rank">CCF A · CORE A*</span>
+      </div>
+      <h3>D<sup>3</sup>: Dynamic Directional Graph-Constrained Data Scheduling for LLM Training</h3>
+      <p class="publication-card__authors"><strong>Yuanjian Xu</strong>, et al. · MSRA</p>
+      <p class="publication-card__summary">D<sup>3</sup> models gradient and curvature interactions between micro-batches as a directional graph, then solves for a training order that improves the optimization trajectory.</p>
+      <div class="publication-card__links">
+        <a href="https://arxiv.org/abs/2605.31164" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Paper</a>
+        <a href="https://github.com/xuyj233/D3" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="publication-card">
+    <figure class="publication-card__media">
+      <img src="{{ '/static/publication-figures/cube.webp' | relative_url }}" alt="CUBE geometric signatures illustrated with Rubik's cube trajectories" loading="lazy">
+      <figcaption>Method overview. Directness, update scale, and early settling describe the internal geometry of reasoning.</figcaption>
+    </figure>
+    <div class="publication-card__body">
+      <div class="publication-card__tags">
+        <span class="publication-tag publication-tag--published">ICLR 2027</span>
+        <span class="publication-tag publication-tag--rank">CCF A · CORE A*</span>
+      </div>
+      <h3>CUBE: Benchmarking Sample Reasoning Quality from Internal Geometric Dynamics in LLMs</h3>
+      <p class="publication-card__authors"><strong>Yuanjian Xu</strong>, et al. · Tencent Hunyuan</p>
+      <p class="publication-card__summary">CUBE evaluates reasoning samples through layerwise geometric dynamics, measuring whether internal trajectories are direct, substantive, and convergent.</p>
+    </div>
+  </article>
+
+  <article class="publication-card">
+    <figure class="publication-card__media">
       <a href="https://aclanthology.org/2026.acl-short.28/" target="_blank" rel="noopener">
         <img src="{{ '/static/publication-figures/dograph.webp' | relative_url }}" alt="PCA projections of domain gradients across training epochs" loading="lazy">
       </a>
@@ -428,64 +446,6 @@ My papers have been accepted at leading conferences such as **ICLR**, **ICML**, 
       <div class="publication-card__links">
         <a href="https://aclanthology.org/2026.acl-short.28/" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Paper</a>
       </div>
-    </div>
-  </article>
-
-  <article class="publication-card">
-    <figure class="publication-card__media">
-      <a href="https://aclanthology.org/2023.acl-long.690/" target="_blank" rel="noopener">
-        <img src="{{ '/static/publication-figures/hardpt.webp' | relative_url }}" alt="HardPT sample stratification and adaptive contrastive learning architecture" loading="lazy">
-      </a>
-      <figcaption>Method overview. HardPT separates easy, hard, and misleading samples, then constructs contrastive supervision.</figcaption>
-    </figure>
-    <div class="publication-card__body">
-      <div class="publication-card__tags">
-        <span class="publication-tag publication-tag--published">ACL 2023</span>
-        <span class="publication-tag publication-tag--rank">CCF A · CORE A*</span>
-      </div>
-      <h3>Hard Sample Aware Prompt-Tuning</h3>
-      <p class="publication-card__authors"><strong>Yuanjian Xu</strong>, et al. · THU AIR</p>
-      <p class="publication-card__summary">HardPT identifies examples that provide useful difficulty and builds adaptive contrastive batches so prompt-tuning focuses on informative hard samples.</p>
-      <div class="publication-card__links">
-        <a href="https://aclanthology.org/2023.acl-long.690/" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Paper</a>
-      </div>
-    </div>
-  </article>
-
-  <article class="publication-card">
-    <figure class="publication-card__media">
-      <a href="https://github.com/xuyj233/data_strategy_survey" target="_blank" rel="noopener">
-        <img src="{{ '/static/publication-figures/survey.webp' | relative_url }}" alt="Landscape of data strategies across the LLM training lifecycle" loading="lazy">
-      </a>
-      <figcaption>Survey overview. The landscape connects pretraining and post-training data strategies across the LLM lifecycle.</figcaption>
-    </figure>
-    <div class="publication-card__body">
-      <div class="publication-card__tags">
-        <span class="publication-tag publication-tag--review">Under Review at ACL 2027 · Survey</span>
-        <span class="publication-tag publication-tag--rank">CCF A · CORE A*</span>
-      </div>
-      <h3>Data Strategy in Action: Identifying High-Quality Corpora Across the LLM Training Lifecycle</h3>
-      <p class="publication-card__authors"><strong>Yuanjian Xu</strong>, et al.</p>
-      <p class="publication-card__summary">This survey organizes data strategies by training stage and decision granularity, showing how quality criteria and selection policies evolve across the full LLM training lifecycle.</p>
-      <div class="publication-card__links">
-        <a href="https://github.com/xuyj233/data_strategy_survey" target="_blank" rel="noopener"><i class="fab fa-github"></i> Survey Resources</a>
-      </div>
-    </div>
-  </article>
-
-  <article class="publication-card">
-    <figure class="publication-card__media">
-      <img src="{{ '/static/publication-figures/cube.webp' | relative_url }}" alt="CUBE geometric signatures illustrated with Rubik's cube trajectories" loading="lazy">
-      <figcaption>Method overview. Directness, update scale, and early settling describe the internal geometry of reasoning.</figcaption>
-    </figure>
-    <div class="publication-card__body">
-      <div class="publication-card__tags">
-        <span class="publication-tag publication-tag--published">Accepted at ICLR 2027</span>
-        <span class="publication-tag publication-tag--rank">CCF A · CORE A*</span>
-      </div>
-      <h3>CUBE: Benchmarking Sample Reasoning Quality from Internal Geometric Dynamics in LLMs</h3>
-      <p class="publication-card__authors"><strong>Yuanjian Xu</strong>, et al. · Tencent Hunyuan</p>
-      <p class="publication-card__summary">CUBE evaluates reasoning samples through layerwise geometric dynamics, measuring whether internal trajectories are direct, substantive, and convergent.</p>
     </div>
   </article>
 
@@ -513,6 +473,27 @@ My papers have been accepted at leading conferences such as **ICLR**, **ICML**, 
 
   <article class="publication-card">
     <figure class="publication-card__media">
+      <a href="https://aclanthology.org/2023.acl-long.690/" target="_blank" rel="noopener">
+        <img src="{{ '/static/publication-figures/hardpt.webp' | relative_url }}" alt="HardPT sample stratification and adaptive contrastive learning architecture" loading="lazy">
+      </a>
+      <figcaption>Method overview. HardPT separates easy, hard, and misleading samples, then constructs contrastive supervision.</figcaption>
+    </figure>
+    <div class="publication-card__body">
+      <div class="publication-card__tags">
+        <span class="publication-tag publication-tag--published">ACL 2023</span>
+        <span class="publication-tag publication-tag--rank">CCF A · CORE A*</span>
+      </div>
+      <h3>Hard Sample Aware Prompt-Tuning</h3>
+      <p class="publication-card__authors"><strong>Yuanjian Xu</strong>, et al. · THU AIR</p>
+      <p class="publication-card__summary">HardPT identifies examples that provide useful difficulty and builds adaptive contrastive batches so prompt-tuning focuses on informative hard samples.</p>
+      <div class="publication-card__links">
+        <a href="https://aclanthology.org/2023.acl-long.690/" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Paper</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="publication-card">
+    <figure class="publication-card__media">
       <a href="https://arxiv.org/abs/2601.07180" target="_blank" rel="noopener">
         <img src="{{ '/static/publication-figures/structured-reasoning.webp' | relative_url }}" alt="Structured reasoning training framework with targeted SFT and staged reinforcement learning" loading="lazy">
       </a>
@@ -520,20 +501,56 @@ My papers have been accepted at leading conferences such as **ICLR**, **ICML**, 
     </figure>
     <div class="publication-card__body">
       <div class="publication-card__tags">
-        <span class="publication-tag publication-tag--review">Under Review at ICLR 2027</span>
-        <span class="publication-tag publication-tag--rank">CCF A · CORE A*</span>
+        <span class="publication-tag publication-tag--preprint">arXiv</span>
       </div>
       <h3>Structured Reasoning for Large Language Models</h3>
       <p class="publication-card__authors">Jinyi Han, Zixiang Di, Zishang Jiang, Ying Liao, Jianing Hao, <strong>Yuanjian Xu</strong>, Yanghua Xiao</p>
       <p class="publication-card__summary">We structure chain-of-thought trajectories into generation, verification, and revision components to assess reasoning quality and provide targeted supervision.</p>
       <div class="publication-card__links">
-        <a href="https://arxiv.org/abs/2601.07180" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Earlier Version</a>
+        <a href="https://arxiv.org/abs/2601.07180" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> arXiv</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="publication-card">
+    <figure class="publication-card__media">
+      <a href="https://github.com/xuyj233/data_strategy_survey" target="_blank" rel="noopener">
+        <img src="{{ '/static/publication-figures/survey.webp' | relative_url }}" alt="Landscape of data strategies across the LLM training lifecycle" loading="lazy">
+      </a>
+      <figcaption>Survey overview. The landscape connects pretraining and post-training data strategies across the LLM lifecycle.</figcaption>
+    </figure>
+    <div class="publication-card__body">
+      <div class="publication-card__tags">
+        <span class="publication-tag publication-tag--review">Under Review at ACL 2027 · Survey</span>
+        <span class="publication-tag publication-tag--rank">CCF A · CORE A*</span>
+      </div>
+      <h3>Data Strategy in Action: Identifying High-Quality Corpora Across the LLM Training Lifecycle</h3>
+      <p class="publication-card__authors"><strong>Yuanjian Xu</strong>, et al.</p>
+      <p class="publication-card__summary">This survey organizes data strategies by training stage and decision granularity, showing how quality criteria and selection policies evolve across the full LLM training lifecycle.</p>
+      <div class="publication-card__links">
+        <a href="https://github.com/xuyj233/data_strategy_survey" target="_blank" rel="noopener"><i class="fab fa-github"></i> Survey Resources</a>
       </div>
     </div>
   </article>
 </div>
 
-## 📝 Selected Publications (Data Construction)
+</div>
+</div>
+
+<div id="publications" class="content-section">
+
+<div markdown="1">
+<span class='anchor' id='-publications'></span>
+
+## Other Papers
+
+- [<span style="background-color: #ffebee; color: #c62828; padding: 2px 8px; border-radius: 4px; font-weight: bold;">ICASSP 2026 Oral 🏆</span>] **Yuanjian Xu**, et al. *HGAN-SDEs: Learning Neural Stochastic Differential Equations with Hermite-Guided Adversarial Training* [<a href="https://arxiv.org/abs/2512.20272" style="color: #1976d2;"><i class="fas fa-file-pdf"></i> Paper</a>]. <span style="color: #d32f2f; font-weight: bold;">[CCF B]</span> <span style="color: #d32f2f; font-weight: bold;">[CORE A]</span>
+
+- [<span style="background-color: #ffebee; color: #c62828; padding: 2px 8px; border-radius: 4px; font-weight: bold;">ICAIF 2025</span>] **Yuanjian Xu**, et al. *LENS: Large Pre-trained Transformer for Exploring Financial Time Series Regularities* [<a href="https://arxiv.org/abs/2408.10111" style="color: #1976d2;"><i class="fas fa-file-pdf"></i> Paper</a>]. <span style="color: #7b7b7b; font-style: italic;">(Leading conference for AI in Finance)</span>
+
+- [<span style="background-color: #e3f2fd; color: #1565c0; padding: 2px 8px; border-radius: 4px; font-weight: bold;">Under Review at AAAI 2027</span>] **Yuanjian Xu**, et al. *Rethinking Neural SDEs under Shifting Data-Generating Processes*. <span style="color: #d32f2f; font-weight: bold;">[CCF A]</span>
+
+### 📝 Selected Publications (Data Construction)
 
 <div class="publication-showcase" aria-label="Selected data construction publications">
   <article class="publication-card">
@@ -635,23 +652,6 @@ My papers have been accepted at leading conferences such as **ICLR**, **ICML**, 
   </article>
 </div>
 
-</div>
-</div>
-
-<div id="publications" class="content-section">
-
-<div markdown="1">
-<span class='anchor' id='-publications'></span>
-
-
-
-## Other Papers
-
-- [<span style="background-color: #ffebee; color: #c62828; padding: 2px 8px; border-radius: 4px; font-weight: bold;">ICASSP 2026 Oral 🏆</span>] **Yuanjian Xu**, et al. *HGAN-SDEs: Learning Neural Stochastic Differential Equations with Hermite-Guided Adversarial Training* [<a href="https://arxiv.org/abs/2512.20272" style="color: #1976d2;"><i class="fas fa-file-pdf"></i> Paper</a>]. <span style="color: #d32f2f; font-weight: bold;">[CCF B]</span> <span style="color: #d32f2f; font-weight: bold;">[CORE A]</span>
-
-- [<span style="background-color: #ffebee; color: #c62828; padding: 2px 8px; border-radius: 4px; font-weight: bold;">ICAIF 2025</span>] **Yuanjian Xu**, et al. *LENS: Large Pre-trained Transformer for Exploring Financial Time Series Regularities* [<a href="https://arxiv.org/abs/2408.10111" style="color: #1976d2;"><i class="fas fa-file-pdf"></i> Paper</a>]. <span style="color: #7b7b7b; font-style: italic;">(Leading conference for AI in Finance)</span>
-
-- [<span style="background-color: #e3f2fd; color: #1565c0; padding: 2px 8px; border-radius: 4px; font-weight: bold;">Under Review at AAAI 2027</span>] **Yuanjian Xu**, et al. *Rethinking Neural SDEs under Shifting Data-Generating Processes*. <span style="color: #d32f2f; font-weight: bold;">[CCF A]</span>
 </div>
 </div>
 

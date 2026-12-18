@@ -385,9 +385,9 @@ My papers have been accepted at leading conferences such as **ICLR**, **ICML**, 
 }
 </style>
 
-## 📝 Selected Publications (Data Strategy)
+## 📝 Selected Publications
 
-<div class="publication-showcase" aria-label="Selected data strategy publications">
+<div class="publication-showcase" aria-label="Selected publications">
   <article class="publication-card">
     <figure class="publication-card__media">
       <a href="https://arxiv.org/abs/2605.31175" target="_blank" rel="noopener">
@@ -537,27 +537,6 @@ My papers have been accepted at leading conferences such as **ICLR**, **ICML**, 
     <span class="note">(Leading conference for AI in Finance)</span>
   </li>
   <li>
-    [<span class="venue venue--review">Under Review at AAAI 2027</span>] <strong>Yuanjian Xu</strong>, et al.
-    <em>Rethinking Neural SDEs under Shifting Data-Generating Processes</em>.
-    <span class="rank">[CCF A]</span>
-  </li>
-  <li>
-    [<span class="venue venue--preprint">arXiv</span>] Jinyi Han, Zixiang Di, Zishang Jiang, Ying Liao, Jianing Hao, <strong>Yuanjian Xu</strong>, Yanghua Xiao.
-    <em>Structured Reasoning for Large Language Models</em>
-    [<a href="https://arxiv.org/abs/2601.07180" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Paper</a>].
-  </li>
-  <li>
-    [<span class="venue venue--review">Under Review at ACL 2027 · Survey</span>] <strong>Yuanjian Xu</strong>, et al.
-    <em>Data Strategy in Action: Identifying High-Quality Corpora Across the LLM Training Lifecycle</em>
-    [<a href="https://github.com/xuyj233/data_strategy_survey" target="_blank" rel="noopener"><i class="fab fa-github"></i> Survey Resources</a>].
-    <span class="rank">[CCF A]</span> <span class="rank">[CORE A*]</span>
-  </li>
-</ul>
-
-### 📝 Selected Publications (Data Construction)
-
-<ul class="paper-list" markdown="0">
-  <li>
     [<span class="venue">ACL 2026</span>] <strong>Yuanjian Xu</strong>, et al.
     <em>BizCompass: Benchmarking the Reasoning Capabilities of LLMs in Business Knowledge and Applications</em>
     [<a href="https://aclanthology.org/2026.findings-acl.1198/" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Paper</a>]
@@ -569,6 +548,12 @@ My papers have been accepted at leading conferences such as **ICLR**, **ICML**, 
     <em>FinRipple: Aligning Large Language Models with Financial Market for Event Ripple Effect Awareness</em>
     [<a href="https://aclanthology.org/2025.findings-acl.489/" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Paper</a>]
     [<a href="https://github.com/CatherineHao/FinRipple" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>].
+    <span class="rank">[CCF A]</span> <span class="rank">[CORE A*]</span>
+  </li>
+  <li>
+    [<span class="venue venue--review">Under Review at ACL 2027 · Survey</span>] <strong>Yuanjian Xu</strong>, et al.
+    <em>Data Strategy in Action: Identifying High-Quality Corpora Across the LLM Training Lifecycle</em>
+    [<a href="https://github.com/xuyj233/data_strategy_survey" target="_blank" rel="noopener"><i class="fab fa-github"></i> Survey Resources</a>].
     <span class="rank">[CCF A]</span> <span class="rank">[CORE A*]</span>
   </li>
   <li>
@@ -589,6 +574,15 @@ My papers have been accepted at leading conferences such as **ICLR**, **ICML**, 
     [<span class="venue venue--review">Under Review at ACL 2027</span>] Wei Guo, <strong>Yuanjian Xu</strong>, et al.
     <em>Bridging Foundational and Agentic Capabilities of LLMs</em>.
     <span class="rank">[CCF A]</span> <span class="rank">[CORE A*]</span>
+  </li>
+  <li>
+    [<span class="venue venue--preprint">arXiv</span>] <strong>Yuanjian Xu</strong>, et al.
+    <em>Rethinking Neural SDEs under Shifting Data-Generating Processes</em>.
+  </li>
+  <li>
+    [<span class="venue venue--preprint">arXiv</span>] Jinyi Han, Zixiang Di, Zishang Jiang, Ying Liao, Jianing Hao, <strong>Yuanjian Xu</strong>, Yanghua Xiao.
+    <em>Structured Reasoning for Large Language Models</em>
+    [<a href="https://arxiv.org/abs/2601.07180" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Paper</a>].
   </li>
 </ul>
 

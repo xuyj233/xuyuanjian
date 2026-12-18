@@ -254,9 +254,6 @@ My papers have been accepted at leading conferences such as **ICLR**, **ICML**, 
   transform: translateY(-2px);
   box-shadow: 0 8px 24px rgba(15, 23, 42, 0.09);
 }
-.publication-showcase--text-only .publication-card {
-  grid-template-columns: minmax(0, 1fr);
-}
 .publication-card__media {
   display: flex;
   flex-direction: column;
@@ -304,18 +301,9 @@ My papers have been accepted at leading conferences such as **ICLR**, **ICML**, 
 .publication-tag--published {
   color: #b42318;
   background: #ffebe9;
-}
-.publication-tag--review {
-  color: #175cd3;
-  background: #eaf2ff;
-}
-.publication-tag--published,
-.publication-tag--review,
-.publication-tag--preprint {
   font-size: 0.75em;
   font-weight: 800;
 }
-.publication-tag--preprint,
 .publication-tag--rank {
   color: #475467;
   background: #f2f4f7;
@@ -352,6 +340,35 @@ My papers have been accepted at leading conferences such as **ICLR**, **ICML**, 
 }
 .publication-card__links a:hover {
   text-decoration: underline;
+}
+.paper-list .venue {
+  background-color: #ffebee;
+  color: #c62828;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: bold;
+  box-decoration-break: clone;
+}
+.paper-list .venue--review {
+  background-color: #e3f2fd;
+  color: #1565c0;
+}
+.paper-list .venue--preprint {
+  background-color: #f2f4f7;
+  color: #475467;
+}
+.paper-list a {
+  color: #1976d2;
+  white-space: nowrap;
+}
+.paper-list .rank {
+  color: #d32f2f;
+  font-weight: bold;
+  white-space: nowrap;
+}
+.paper-list .note {
+  color: #7b7b7b;
+  font-style: italic;
 }
 @media (max-width: 760px) {
   .publication-card {
@@ -506,118 +523,74 @@ My papers have been accepted at leading conferences such as **ICLR**, **ICML**, 
 
 ## Other Papers
 
-- [<span style="background-color: #ffebee; color: #c62828; padding: 2px 8px; border-radius: 4px; font-weight: bold;">ICASSP 2026 Oral 🏆</span>] **Yuanjian Xu**, et al. *HGAN-SDEs: Learning Neural Stochastic Differential Equations with Hermite-Guided Adversarial Training* [<a href="https://arxiv.org/abs/2512.20272" style="color: #1976d2;"><i class="fas fa-file-pdf"></i> Paper</a>]. <span style="color: #d32f2f; font-weight: bold;">[CCF B]</span> <span style="color: #d32f2f; font-weight: bold;">[CORE A]</span>
-
-- [<span style="background-color: #ffebee; color: #c62828; padding: 2px 8px; border-radius: 4px; font-weight: bold;">ICAIF 2025</span>] **Yuanjian Xu**, et al. *LENS: Large Pre-trained Transformer for Exploring Financial Time Series Regularities* [<a href="https://arxiv.org/abs/2408.10111" style="color: #1976d2;"><i class="fas fa-file-pdf"></i> Paper</a>]. <span style="color: #7b7b7b; font-style: italic;">(Leading conference for AI in Finance)</span>
-
-- [<span style="background-color: #e3f2fd; color: #1565c0; padding: 2px 8px; border-radius: 4px; font-weight: bold;">Under Review at AAAI 2027</span>] **Yuanjian Xu**, et al. *Rethinking Neural SDEs under Shifting Data-Generating Processes*. <span style="color: #d32f2f; font-weight: bold;">[CCF A]</span>
-
-<div class="publication-showcase publication-showcase--text-only" aria-label="Additional data strategy publications" markdown="0">
-  <article class="publication-card">
-    <div class="publication-card__body">
-      <div class="publication-card__tags">
-        <span class="publication-tag publication-tag--preprint">arXiv</span>
-      </div>
-      <h3>Structured Reasoning for Large Language Models</h3>
-      <p class="publication-card__authors">Jinyi Han, Zixiang Di, Zishang Jiang, Ying Liao, Jianing Hao, <strong>Yuanjian Xu</strong>, Yanghua Xiao</p>
-      <p class="publication-card__summary">We structure chain-of-thought trajectories into generation, verification, and revision components to assess reasoning quality and provide targeted supervision.</p>
-      <div class="publication-card__links">
-        <a href="https://arxiv.org/abs/2601.07180" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> arXiv</a>
-      </div>
-    </div>
-  </article>
-
-  <article class="publication-card">
-    <div class="publication-card__body">
-      <div class="publication-card__tags">
-        <span class="publication-tag publication-tag--review">Under Review at ACL 2027 · Survey</span>
-        <span class="publication-tag publication-tag--rank">CCF A · CORE A*</span>
-      </div>
-      <h3>Data Strategy in Action: Identifying High-Quality Corpora Across the LLM Training Lifecycle</h3>
-      <p class="publication-card__authors"><strong>Yuanjian Xu</strong>, et al.</p>
-      <p class="publication-card__summary">This survey organizes data strategies by training stage and decision granularity, showing how quality criteria and selection policies evolve across the full LLM training lifecycle.</p>
-      <div class="publication-card__links">
-        <a href="https://github.com/xuyj233/data_strategy_survey" target="_blank" rel="noopener"><i class="fab fa-github"></i> Survey Resources</a>
-      </div>
-    </div>
-  </article>
-</div>
+<ul class="paper-list" markdown="0">
+  <li>
+    [<span class="venue">ICASSP 2026 Oral 🏆</span>] <strong>Yuanjian Xu</strong>, et al.
+    <em>HGAN-SDEs: Learning Neural Stochastic Differential Equations with Hermite-Guided Adversarial Training</em>
+    [<a href="https://arxiv.org/abs/2512.20272"><i class="fas fa-file-pdf"></i> Paper</a>].
+    <span class="rank">[CCF B]</span> <span class="rank">[CORE A]</span>
+  </li>
+  <li>
+    [<span class="venue">ICAIF 2025</span>] <strong>Yuanjian Xu</strong>, et al.
+    <em>LENS: Large Pre-trained Transformer for Exploring Financial Time Series Regularities</em>
+    [<a href="https://arxiv.org/abs/2408.10111"><i class="fas fa-file-pdf"></i> Paper</a>].
+    <span class="note">(Leading conference for AI in Finance)</span>
+  </li>
+  <li>
+    [<span class="venue venue--review">Under Review at AAAI 2027</span>] <strong>Yuanjian Xu</strong>, et al.
+    <em>Rethinking Neural SDEs under Shifting Data-Generating Processes</em>.
+    <span class="rank">[CCF A]</span>
+  </li>
+  <li>
+    [<span class="venue venue--preprint">arXiv</span>] Jinyi Han, Zixiang Di, Zishang Jiang, Ying Liao, Jianing Hao, <strong>Yuanjian Xu</strong>, Yanghua Xiao.
+    <em>Structured Reasoning for Large Language Models</em>
+    [<a href="https://arxiv.org/abs/2601.07180" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Paper</a>].
+  </li>
+  <li>
+    [<span class="venue venue--review">Under Review at ACL 2027 · Survey</span>] <strong>Yuanjian Xu</strong>, et al.
+    <em>Data Strategy in Action: Identifying High-Quality Corpora Across the LLM Training Lifecycle</em>
+    [<a href="https://github.com/xuyj233/data_strategy_survey" target="_blank" rel="noopener"><i class="fab fa-github"></i> Survey Resources</a>].
+    <span class="rank">[CCF A]</span> <span class="rank">[CORE A*]</span>
+  </li>
+</ul>
 
 ### 📝 Selected Publications (Data Construction)
 
-<div class="publication-showcase publication-showcase--text-only" aria-label="Selected data construction publications" markdown="0">
-  <article class="publication-card">
-    <div class="publication-card__body">
-      <div class="publication-card__tags">
-        <span class="publication-tag publication-tag--published">ACL 2026</span>
-        <span class="publication-tag publication-tag--rank">CCF A · CORE A*</span>
-      </div>
-      <h3>BizCompass: Benchmarking the Reasoning Capabilities of LLMs in Business Knowledge and Applications</h3>
-      <p class="publication-card__authors"><strong>Yuanjian Xu</strong>, et al.</p>
-      <p class="publication-card__summary">BizCompass provides a construction and validation pipeline for evaluating LLM reasoning across business knowledge and application scenarios.</p>
-      <div class="publication-card__links">
-        <a href="https://aclanthology.org/2026.findings-acl.1198/" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Paper</a>
-        <a href="https://github.com/CatherineHao/BizCompass" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
-      </div>
-    </div>
-  </article>
-
-  <article class="publication-card">
-    <div class="publication-card__body">
-      <div class="publication-card__tags">
-        <span class="publication-tag publication-tag--published">ACL 2025</span>
-        <span class="publication-tag publication-tag--rank">CCF A · CORE A*</span>
-      </div>
-      <h3>FinRipple: Aligning Large Language Models with Financial Market for Event Ripple Effect Awareness</h3>
-      <p class="publication-card__authors"><strong>Yuanjian Xu</strong>, et al.</p>
-      <p class="publication-card__summary">FinRipple defines event ripple effect prediction and aligns LLMs with dynamic market structure through knowledge graph injection and market-feedback optimization.</p>
-      <div class="publication-card__links">
-        <a href="https://aclanthology.org/2025.findings-acl.489/" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Paper</a>
-        <a href="https://github.com/CatherineHao/FinRipple" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
-      </div>
-    </div>
-  </article>
-
-  <article class="publication-card">
-    <div class="publication-card__body">
-      <div class="publication-card__tags">
-        <span class="publication-tag publication-tag--review">Under Review at ACL 2027</span>
-        <span class="publication-tag publication-tag--rank">CCF A · CORE A*</span>
-      </div>
-      <h3>Skill-Use: Can LLMs Actually Use Skills in Agentic Harnesses?</h3>
-      <p class="publication-card__authors">Jinyi Han*, <strong>Yuanjian Xu*</strong>, et al. · Equal contribution · Tencent Hunyuan</p>
-      <p class="publication-card__summary">Skill-Use evaluates whether LLM agents can recognize, invoke, and correctly apply reusable skills, rather than merely solving tasks from parametric knowledge.</p>
-      <div class="publication-card__links">
-        <a href="https://arxiv.org/abs/2608.04828" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Paper</a>
-        <a href="https://github.com/JinyiHan99/Skill-Use-Bench" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
-      </div>
-    </div>
-  </article>
-
-  <article class="publication-card">
-    <div class="publication-card__body">
-      <div class="publication-card__tags">
-        <span class="publication-tag publication-tag--review">Under Review at ACL 2027</span>
-        <span class="publication-tag publication-tag--rank">CCF A · CORE A*</span>
-      </div>
-      <h3>Can LLMs Stay Robust in Noisy Agentic Environments?</h3>
-      <p class="publication-card__authors"><strong>Yuanjian Xu</strong>, et al. · Tencent Hunyuan</p>
-      <p class="publication-card__summary">NoiseBench evaluates agent robustness across four interaction targets and three perturbation types, revealing whether models recover from missing, redundant, and incorrect information during interaction.</p>
-    </div>
-  </article>
-
-  <article class="publication-card">
-    <div class="publication-card__body">
-      <div class="publication-card__tags">
-        <span class="publication-tag publication-tag--review">Under Review at ACL 2027</span>
-        <span class="publication-tag publication-tag--rank">CCF A · CORE A*</span>
-      </div>
-      <h3>Bridging Foundational and Agentic Capabilities of LLMs</h3>
-      <p class="publication-card__authors">Wei Guo, <strong>Yuanjian Xu</strong>, et al.</p>
-      <p class="publication-card__summary">We connect benchmark-derived foundational profiles with trajectory-derived operation profiles, exposing capability realization gaps and improving prediction of agent task outcomes.</p>
-    </div>
-  </article>
-</div>
+<ul class="paper-list" markdown="0">
+  <li>
+    [<span class="venue">ACL 2026</span>] <strong>Yuanjian Xu</strong>, et al.
+    <em>BizCompass: Benchmarking the Reasoning Capabilities of LLMs in Business Knowledge and Applications</em>
+    [<a href="https://aclanthology.org/2026.findings-acl.1198/" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Paper</a>]
+    [<a href="https://github.com/CatherineHao/BizCompass" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>].
+    <span class="rank">[CCF A]</span> <span class="rank">[CORE A*]</span>
+  </li>
+  <li>
+    [<span class="venue">ACL 2025</span>] <strong>Yuanjian Xu</strong>, et al.
+    <em>FinRipple: Aligning Large Language Models with Financial Market for Event Ripple Effect Awareness</em>
+    [<a href="https://aclanthology.org/2025.findings-acl.489/" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Paper</a>]
+    [<a href="https://github.com/CatherineHao/FinRipple" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>].
+    <span class="rank">[CCF A]</span> <span class="rank">[CORE A*]</span>
+  </li>
+  <li>
+    [<span class="venue venue--review">Under Review at ACL 2027</span>] Jinyi Han*, <strong>Yuanjian Xu*</strong>, et al.
+    <em>Skill-Use: Can LLMs Actually Use Skills in Agentic Harnesses?</em>
+    [<a href="https://arxiv.org/abs/2608.04828" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Paper</a>]
+    [<a href="https://github.com/JinyiHan99/Skill-Use-Bench" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>].
+    <span class="rank">[CCF A]</span> <span class="rank">[CORE A*]</span>
+    <span class="note">(Equal contribution · Tencent Hunyuan)</span>
+  </li>
+  <li>
+    [<span class="venue venue--review">Under Review at ACL 2027</span>] <strong>Yuanjian Xu</strong>, et al.
+    <em>Can LLMs Stay Robust in Noisy Agentic Environments?</em>
+    <span class="rank">[CCF A]</span> <span class="rank">[CORE A*]</span>
+    <span class="note">(Tencent Hunyuan)</span>
+  </li>
+  <li>
+    [<span class="venue venue--review">Under Review at ACL 2027</span>] Wei Guo, <strong>Yuanjian Xu</strong>, et al.
+    <em>Bridging Foundational and Agentic Capabilities of LLMs</em>.
+    <span class="rank">[CCF A]</span> <span class="rank">[CORE A*]</span>
+  </li>
+</ul>
 
 </div>
 </div>

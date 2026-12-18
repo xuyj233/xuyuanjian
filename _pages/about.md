@@ -521,8 +521,6 @@ My papers have been accepted at leading conferences such as **ICLR**, **ICML**, 
 <div markdown="1">
 <span class='anchor' id='-publications'></span>
 
-## Other Papers
-
 <ul class="paper-list" markdown="0">
   <li>
     [<span class="venue">ICASSP 2026 Oral 🏆</span>] <strong>Yuanjian Xu</strong>, et al.

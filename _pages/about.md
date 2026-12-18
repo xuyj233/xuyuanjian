@@ -390,6 +390,44 @@ My papers have been accepted at leading conferences such as **ICLR**, **ICML**, 
 <div class="publication-showcase" aria-label="Selected publications">
   <article class="publication-card">
     <figure class="publication-card__media">
+      <img src="{{ '/static/publication-figures/cube.webp' | relative_url }}" alt="CUBE geometric signatures illustrated with Rubik's cube trajectories" loading="lazy">
+      <figcaption>Method overview. Directness, update scale, and early settling describe the internal geometry of reasoning.</figcaption>
+    </figure>
+    <div class="publication-card__body">
+      <div class="publication-card__tags">
+        <span class="publication-tag publication-tag--published">ICLR 2027</span>
+        <span class="publication-tag publication-tag--rank">CCF A · CORE A*</span>
+      </div>
+      <h3>CUBE: Benchmarking Sample Reasoning Quality from Internal Geometric Dynamics in LLMs</h3>
+      <p class="publication-card__authors"><strong>Yuanjian Xu</strong>, et al. · Tencent Hunyuan</p>
+      <p class="publication-card__summary">CUBE evaluates reasoning samples through layerwise geometric dynamics, measuring whether internal trajectories are direct, substantive, and convergent.</p>
+    </div>
+  </article>
+
+  <article class="publication-card">
+    <figure class="publication-card__media">
+      <a href="https://openreview.net/forum?id=RwFzh7uPPD" target="_blank" rel="noopener">
+        <img src="{{ '/static/publication-figures/dllm-kd.webp' | relative_url }}" alt="Two-stage knowledge distillation framework for diffusion language models" loading="lazy">
+      </a>
+      <figcaption>Method overview. Static off-policy distillation is followed by on-policy learning from the student's own diffusion trajectories.</figcaption>
+    </figure>
+    <div class="publication-card__body">
+      <div class="publication-card__tags">
+        <span class="publication-tag publication-tag--published">NeurIPS 2026</span>
+        <span class="publication-tag publication-tag--rank">CCF A · CORE A*</span>
+      </div>
+      <h3>Rethinking Knowledge Distillation for Diffusion Language Models</h3>
+      <p class="publication-card__authors">Yuxuan Sun, <strong>Yuanjian Xu</strong>, et al.</p>
+      <p class="publication-card__summary">We identify the distribution mismatch behind classical distillation for diffusion language models and combine a stable off-policy foundation with on-policy trajectory learning.</p>
+      <div class="publication-card__links">
+        <a href="https://openreview.net/forum?id=RwFzh7uPPD" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Paper</a>
+        <a href="https://neurips.cc/virtual/2026/poster/152596" target="_blank" rel="noopener"><i class="fas fa-file-alt"></i> Abstract</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="publication-card">
+    <figure class="publication-card__media">
       <a href="https://arxiv.org/abs/2605.31175" target="_blank" rel="noopener">
         <img src="{{ '/static/publication-figures/direct.webp' | relative_url }}" alt="Geometric comparison of stable training and annealing" loading="lazy">
       </a>
@@ -434,22 +472,6 @@ My papers have been accepted at leading conferences such as **ICLR**, **ICML**, 
 
   <article class="publication-card">
     <figure class="publication-card__media">
-      <img src="{{ '/static/publication-figures/cube.webp' | relative_url }}" alt="CUBE geometric signatures illustrated with Rubik's cube trajectories" loading="lazy">
-      <figcaption>Method overview. Directness, update scale, and early settling describe the internal geometry of reasoning.</figcaption>
-    </figure>
-    <div class="publication-card__body">
-      <div class="publication-card__tags">
-        <span class="publication-tag publication-tag--published">ICLR 2027</span>
-        <span class="publication-tag publication-tag--rank">CCF A · CORE A*</span>
-      </div>
-      <h3>CUBE: Benchmarking Sample Reasoning Quality from Internal Geometric Dynamics in LLMs</h3>
-      <p class="publication-card__authors"><strong>Yuanjian Xu</strong>, et al. · Tencent Hunyuan</p>
-      <p class="publication-card__summary">CUBE evaluates reasoning samples through layerwise geometric dynamics, measuring whether internal trajectories are direct, substantive, and convergent.</p>
-    </div>
-  </article>
-
-  <article class="publication-card">
-    <figure class="publication-card__media">
       <a href="https://aclanthology.org/2026.acl-short.28/" target="_blank" rel="noopener">
         <img src="{{ '/static/publication-figures/dograph.webp' | relative_url }}" alt="PCA projections of domain gradients across training epochs" loading="lazy">
       </a>
@@ -465,28 +487,6 @@ My papers have been accepted at leading conferences such as **ICLR**, **ICML**, 
       <p class="publication-card__summary">The paper connects domain distributions with gradient dynamics. DoGraph uses these relationships to optimize data mixing and explain how domain weighting affects generalization.</p>
       <div class="publication-card__links">
         <a href="https://aclanthology.org/2026.acl-short.28/" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Paper</a>
-      </div>
-    </div>
-  </article>
-
-  <article class="publication-card">
-    <figure class="publication-card__media">
-      <a href="https://openreview.net/forum?id=RwFzh7uPPD" target="_blank" rel="noopener">
-        <img src="{{ '/static/publication-figures/dllm-kd.webp' | relative_url }}" alt="Two-stage knowledge distillation framework for diffusion language models" loading="lazy">
-      </a>
-      <figcaption>Method overview. Static off-policy distillation is followed by on-policy learning from the student's own diffusion trajectories.</figcaption>
-    </figure>
-    <div class="publication-card__body">
-      <div class="publication-card__tags">
-        <span class="publication-tag publication-tag--published">NeurIPS 2026</span>
-        <span class="publication-tag publication-tag--rank">CCF A · CORE A*</span>
-      </div>
-      <h3>Rethinking Knowledge Distillation for Diffusion Language Models</h3>
-      <p class="publication-card__authors">Yuxuan Sun, <strong>Yuanjian Xu</strong>, et al.</p>
-      <p class="publication-card__summary">We identify the distribution mismatch behind classical distillation for diffusion language models and combine a stable off-policy foundation with on-policy trajectory learning.</p>
-      <div class="publication-card__links">
-        <a href="https://openreview.net/forum?id=RwFzh7uPPD" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Paper</a>
-        <a href="https://neurips.cc/virtual/2026/poster/152596" target="_blank" rel="noopener"><i class="fas fa-file-alt"></i> Abstract</a>
       </div>
     </div>
   </article>

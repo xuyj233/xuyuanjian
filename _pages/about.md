@@ -254,6 +254,9 @@ My papers have been accepted at leading conferences such as **ICLR**, **ICML**, 
   transform: translateY(-2px);
   box-shadow: 0 8px 24px rgba(15, 23, 42, 0.09);
 }
+.publication-showcase--text-only .publication-card {
+  grid-template-columns: minmax(0, 1fr);
+}
 .publication-card__media {
   display: flex;
   flex-direction: column;
@@ -301,9 +304,18 @@ My papers have been accepted at leading conferences such as **ICLR**, **ICML**, 
 .publication-tag--published {
   color: #b42318;
   background: #ffebe9;
+}
+.publication-tag--review {
+  color: #175cd3;
+  background: #eaf2ff;
+}
+.publication-tag--published,
+.publication-tag--review,
+.publication-tag--preprint {
   font-size: 0.75em;
   font-weight: 800;
 }
+.publication-tag--preprint,
 .publication-tag--rank {
   color: #475467;
   background: #f2f4f7;
@@ -494,41 +506,118 @@ My papers have been accepted at leading conferences such as **ICLR**, **ICML**, 
 
 ## Other Papers
 
-- **ICASSP 2026 Oral 🏆** — *HGAN-SDEs: Learning Neural Stochastic Differential Equations with Hermite-Guided Adversarial Training*. **Yuanjian Xu**, et al. · CCF B · CORE A · [Paper](https://arxiv.org/abs/2512.20272)
+- [<span style="background-color: #ffebee; color: #c62828; padding: 2px 8px; border-radius: 4px; font-weight: bold;">ICASSP 2026 Oral 🏆</span>] **Yuanjian Xu**, et al. *HGAN-SDEs: Learning Neural Stochastic Differential Equations with Hermite-Guided Adversarial Training* [<a href="https://arxiv.org/abs/2512.20272" style="color: #1976d2;"><i class="fas fa-file-pdf"></i> Paper</a>]. <span style="color: #d32f2f; font-weight: bold;">[CCF B]</span> <span style="color: #d32f2f; font-weight: bold;">[CORE A]</span>
 
-- **ICAIF 2025** — *LENS: Large Pre-trained Transformer for Exploring Financial Time Series Regularities*. **Yuanjian Xu**, et al. · Leading conference for AI in Finance · [Paper](https://arxiv.org/abs/2408.10111)
+- [<span style="background-color: #ffebee; color: #c62828; padding: 2px 8px; border-radius: 4px; font-weight: bold;">ICAIF 2025</span>] **Yuanjian Xu**, et al. *LENS: Large Pre-trained Transformer for Exploring Financial Time Series Regularities* [<a href="https://arxiv.org/abs/2408.10111" style="color: #1976d2;"><i class="fas fa-file-pdf"></i> Paper</a>]. <span style="color: #7b7b7b; font-style: italic;">(Leading conference for AI in Finance)</span>
 
-- **Under Review at AAAI 2027** — *Rethinking Neural SDEs under Shifting Data-Generating Processes*. **Yuanjian Xu**, et al. · CCF A
+- [<span style="background-color: #e3f2fd; color: #1565c0; padding: 2px 8px; border-radius: 4px; font-weight: bold;">Under Review at AAAI 2027</span>] **Yuanjian Xu**, et al. *Rethinking Neural SDEs under Shifting Data-Generating Processes*. <span style="color: #d32f2f; font-weight: bold;">[CCF A]</span>
 
-- **arXiv** — *Structured Reasoning for Large Language Models*. Jinyi Han, Zixiang Di, Zishang Jiang, Ying Liao, Jianing Hao, **Yuanjian Xu**, Yanghua Xiao · [arXiv](https://arxiv.org/abs/2601.07180)
+<div class="publication-showcase publication-showcase--text-only" aria-label="Additional data strategy publications" markdown="0">
+  <article class="publication-card">
+    <div class="publication-card__body">
+      <div class="publication-card__tags">
+        <span class="publication-tag publication-tag--preprint">arXiv</span>
+      </div>
+      <h3>Structured Reasoning for Large Language Models</h3>
+      <p class="publication-card__authors">Jinyi Han, Zixiang Di, Zishang Jiang, Ying Liao, Jianing Hao, <strong>Yuanjian Xu</strong>, Yanghua Xiao</p>
+      <p class="publication-card__summary">We structure chain-of-thought trajectories into generation, verification, and revision components to assess reasoning quality and provide targeted supervision.</p>
+      <div class="publication-card__links">
+        <a href="https://arxiv.org/abs/2601.07180" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> arXiv</a>
+      </div>
+    </div>
+  </article>
 
-  We structure chain-of-thought trajectories into generation, verification, and revision components to assess reasoning quality and provide targeted supervision.
+  <article class="publication-card">
+    <div class="publication-card__body">
+      <div class="publication-card__tags">
+        <span class="publication-tag publication-tag--review">Under Review at ACL 2027 · Survey</span>
+        <span class="publication-tag publication-tag--rank">CCF A · CORE A*</span>
+      </div>
+      <h3>Data Strategy in Action: Identifying High-Quality Corpora Across the LLM Training Lifecycle</h3>
+      <p class="publication-card__authors"><strong>Yuanjian Xu</strong>, et al.</p>
+      <p class="publication-card__summary">This survey organizes data strategies by training stage and decision granularity, showing how quality criteria and selection policies evolve across the full LLM training lifecycle.</p>
+      <div class="publication-card__links">
+        <a href="https://github.com/xuyj233/data_strategy_survey" target="_blank" rel="noopener"><i class="fab fa-github"></i> Survey Resources</a>
+      </div>
+    </div>
+  </article>
+</div>
 
-- **Under Review at ACL 2027 · Survey** — *Data Strategy in Action: Identifying High-Quality Corpora Across the LLM Training Lifecycle*. **Yuanjian Xu**, et al. · CCF A · CORE A\* · [Survey Resources](https://github.com/xuyj233/data_strategy_survey)
+### 📝 Selected Publications (Data Construction)
 
-  This survey organizes data strategies by training stage and decision granularity, showing how quality criteria and selection policies evolve across the full LLM training lifecycle.
+<div class="publication-showcase publication-showcase--text-only" aria-label="Selected data construction publications" markdown="0">
+  <article class="publication-card">
+    <div class="publication-card__body">
+      <div class="publication-card__tags">
+        <span class="publication-tag publication-tag--published">ACL 2026</span>
+        <span class="publication-tag publication-tag--rank">CCF A · CORE A*</span>
+      </div>
+      <h3>BizCompass: Benchmarking the Reasoning Capabilities of LLMs in Business Knowledge and Applications</h3>
+      <p class="publication-card__authors"><strong>Yuanjian Xu</strong>, et al.</p>
+      <p class="publication-card__summary">BizCompass provides a construction and validation pipeline for evaluating LLM reasoning across business knowledge and application scenarios.</p>
+      <div class="publication-card__links">
+        <a href="https://aclanthology.org/2026.findings-acl.1198/" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Paper</a>
+        <a href="https://github.com/CatherineHao/BizCompass" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+      </div>
+    </div>
+  </article>
 
-### Data Construction
+  <article class="publication-card">
+    <div class="publication-card__body">
+      <div class="publication-card__tags">
+        <span class="publication-tag publication-tag--published">ACL 2025</span>
+        <span class="publication-tag publication-tag--rank">CCF A · CORE A*</span>
+      </div>
+      <h3>FinRipple: Aligning Large Language Models with Financial Market for Event Ripple Effect Awareness</h3>
+      <p class="publication-card__authors"><strong>Yuanjian Xu</strong>, et al.</p>
+      <p class="publication-card__summary">FinRipple defines event ripple effect prediction and aligns LLMs with dynamic market structure through knowledge graph injection and market-feedback optimization.</p>
+      <div class="publication-card__links">
+        <a href="https://aclanthology.org/2025.findings-acl.489/" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Paper</a>
+        <a href="https://github.com/CatherineHao/FinRipple" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+      </div>
+    </div>
+  </article>
 
-- **ACL 2026** — *BizCompass: Benchmarking the Reasoning Capabilities of LLMs in Business Knowledge and Applications*. **Yuanjian Xu**, et al. · CCF A · CORE A\* · [Paper](https://aclanthology.org/2026.findings-acl.1198/) · [Code](https://github.com/CatherineHao/BizCompass)
+  <article class="publication-card">
+    <div class="publication-card__body">
+      <div class="publication-card__tags">
+        <span class="publication-tag publication-tag--review">Under Review at ACL 2027</span>
+        <span class="publication-tag publication-tag--rank">CCF A · CORE A*</span>
+      </div>
+      <h3>Skill-Use: Can LLMs Actually Use Skills in Agentic Harnesses?</h3>
+      <p class="publication-card__authors">Jinyi Han*, <strong>Yuanjian Xu*</strong>, et al. · Equal contribution · Tencent Hunyuan</p>
+      <p class="publication-card__summary">Skill-Use evaluates whether LLM agents can recognize, invoke, and correctly apply reusable skills, rather than merely solving tasks from parametric knowledge.</p>
+      <div class="publication-card__links">
+        <a href="https://arxiv.org/abs/2608.04828" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Paper</a>
+        <a href="https://github.com/JinyiHan99/Skill-Use-Bench" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+      </div>
+    </div>
+  </article>
 
-  BizCompass provides a construction and validation pipeline for evaluating LLM reasoning across business knowledge and application scenarios.
+  <article class="publication-card">
+    <div class="publication-card__body">
+      <div class="publication-card__tags">
+        <span class="publication-tag publication-tag--review">Under Review at ACL 2027</span>
+        <span class="publication-tag publication-tag--rank">CCF A · CORE A*</span>
+      </div>
+      <h3>Can LLMs Stay Robust in Noisy Agentic Environments?</h3>
+      <p class="publication-card__authors"><strong>Yuanjian Xu</strong>, et al. · Tencent Hunyuan</p>
+      <p class="publication-card__summary">NoiseBench evaluates agent robustness across four interaction targets and three perturbation types, revealing whether models recover from missing, redundant, and incorrect information during interaction.</p>
+    </div>
+  </article>
 
-- **ACL 2025** — *FinRipple: Aligning Large Language Models with Financial Market for Event Ripple Effect Awareness*. **Yuanjian Xu**, et al. · CCF A · CORE A\* · [Paper](https://aclanthology.org/2025.findings-acl.489/) · [Code](https://github.com/CatherineHao/FinRipple)
-
-  FinRipple defines event ripple effect prediction and aligns LLMs with dynamic market structure through knowledge graph injection and market-feedback optimization.
-
-- **Under Review at ACL 2027** — *Skill-Use: Can LLMs Actually Use Skills in Agentic Harnesses?* Jinyi Han\*, **Yuanjian Xu\***, et al. · Equal contribution · Tencent Hunyuan · CCF A · CORE A\* · [Paper](https://arxiv.org/abs/2608.04828) · [Code](https://github.com/JinyiHan99/Skill-Use-Bench)
-
-  Skill-Use evaluates whether LLM agents can recognize, invoke, and correctly apply reusable skills, rather than merely solving tasks from parametric knowledge.
-
-- **Under Review at ACL 2027** — *Can LLMs Stay Robust in Noisy Agentic Environments?* **Yuanjian Xu**, et al. · Tencent Hunyuan · CCF A · CORE A\*
-
-  NoiseBench evaluates agent robustness across four interaction targets and three perturbation types, revealing whether models recover from missing, redundant, and incorrect information during interaction.
-
-- **Under Review at ACL 2027** — *Bridging Foundational and Agentic Capabilities of LLMs*. Wei Guo, **Yuanjian Xu**, et al. · CCF A · CORE A\*
-
-  We connect benchmark-derived foundational profiles with trajectory-derived operation profiles, exposing capability realization gaps and improving prediction of agent task outcomes.
+  <article class="publication-card">
+    <div class="publication-card__body">
+      <div class="publication-card__tags">
+        <span class="publication-tag publication-tag--review">Under Review at ACL 2027</span>
+        <span class="publication-tag publication-tag--rank">CCF A · CORE A*</span>
+      </div>
+      <h3>Bridging Foundational and Agentic Capabilities of LLMs</h3>
+      <p class="publication-card__authors">Wei Guo, <strong>Yuanjian Xu</strong>, et al.</p>
+      <p class="publication-card__summary">We connect benchmark-derived foundational profiles with trajectory-derived operation profiles, exposing capability realization gaps and improving prediction of agent task outcomes.</p>
+    </div>
+  </article>
+</div>
 
 </div>
 </div>
